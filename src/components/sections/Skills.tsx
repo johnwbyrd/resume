@@ -5,16 +5,19 @@ interface SkillsProps {
 }
 
 export function Skills({ resumeData }: SkillsProps) {
-  const highlights = resumeData?.basics?.highlights;
+  const skills = resumeData?.skills;
 
-  if (!highlights || highlights.length === 0) return null;
+  if (!skills || skills.length === 0) return null;
 
   return (
     <section className="skills">
       <h2>Skills</h2>
       <ul>
-        {highlights.map((h, i) => (
-          <li key={i}>{h}</li>
+        {skills.map((skill, i) => (
+          <li key={i} className="skill-item">
+            {skill.name && <span className="skill-name">{skill.name}: </span>}
+            {skill.keywords?.join(', ')}
+          </li>
         ))}
       </ul>
     </section>

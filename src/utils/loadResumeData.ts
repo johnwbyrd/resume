@@ -47,6 +47,11 @@ export interface ResumeData {
     url?: string;
     highlights?: string[];
   }>;
+  skills?: Array<{
+    name?: string;
+    level?: string;
+    keywords?: string[];
+  }>;
 }
 
 export const resume = resumeJson as ResumeData;

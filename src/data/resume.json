@@ -29,13 +29,10 @@
     ],
     "summary": "Harvard CS. Three decades of engineering leadership building the platforms other developers ship on: the Sega Dreamcast SDK, CRI's audio middleware, the llvm-mos compiler, and Varantic, a patented generative-audio engine in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor. Builds teams from zero, sets up the test bench before the first hire, and is still shipping code: 29 merged llvm-mos pull requests since July 2025, plus open-source AI developer tools and agentic systems built on Claude Code.",
     "highlights": [
-      "Leadership: hiring, coaching, building teams from zero, vendor-to-in-house transitions, Agile and Scrum, CI/CD, offshore ODM partners.",
-      "Languages: C, C++ (since cfront), C#, Python, JavaScript (Node.js), SQL, MATLAB, Lisp.",
-      "Systems & tools: embedded Linux (Yocto), Linux drivers, RTOS, Docker, Git, GitLab, Perforce (depots, Streams), hardware-in-the-loop CI, AWS.",
-      "Applied AI: Claude Code, agentic workflows, RAG, PyTorch, transformer internals, generative audio models, MCP server prototyping (FastAPI).",
-      "Audio: DSP, game audio engines, 3-D sound, middleware, audio tooling, multi-platform console development.",
-      "Compilers & platforms: LLVM (GlobalISel, TableGen, assembler, DWARF/ELF), SDK design (Dreamcast, SNAP).",
-      "Security: vulnerability research and responsible disclosure; found and privately reported a remote-code-execution bug in Crypto++."
+      "Invented Varantic, a generative-audio engine (US Patent 10,453,434) in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor",
+      "Helped Sony defeat an $84M patent claim as its lead expert witness; the jury invalidated all four asserted patents",
+      "Took CRI Middleware's US division from founding to profitability in two years and $1.1M in annual revenue",
+      "29 merged llvm-mos pull requests since July 2025, bringing source-level debugging to the 6502"
     ]
   },
   "work": [
@@ -163,6 +160,83 @@
       "name": "delay-concealment",
       "description": "Jitter-buffer depth recommender for real-time audio: models network packet delay statistically, refits online, and tells the receiver when to grow or shrink its buffer.",
       "url": "https://github.com/johnwbyrd/delay-concealment"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Leadership",
+      "keywords": [
+        "hiring",
+        "coaching",
+        "building teams from zero",
+        "vendor-to-in-house transitions",
+        "Agile and Scrum",
+        "CI/CD",
+        "offshore ODM partners"
+      ]
+    },
+    {
+      "name": "Languages",
+      "keywords": [
+        "C",
+        "C++ (since cfront)",
+        "C#",
+        "Python",
+        "JavaScript (Node.js)",
+        "SQL",
+        "MATLAB",
+        "Lisp"
+      ]
+    },
+    {
+      "name": "Systems & tools",
+      "keywords": [
+        "embedded Linux (Yocto)",
+        "Linux drivers",
+        "RTOS",
+        "Docker",
+        "Git",
+        "GitLab",
+        "Perforce (depots, Streams)",
+        "hardware-in-the-loop CI",
+        "AWS"
+      ]
+    },
+    {
+      "name": "Applied AI",
+      "keywords": [
+        "Claude Code",
+        "agentic workflows",
+        "RAG",
+        "PyTorch",
+        "transformer internals",
+        "generative audio models",
+        "MCP server prototyping (FastAPI)"
+      ]
+    },
+    {
+      "name": "Audio",
+      "keywords": [
+        "DSP",
+        "game audio engines",
+        "3-D sound",
+        "middleware",
+        "audio tooling",
+        "multi-platform console development"
+      ]
+    },
+    {
+      "name": "Compilers & platforms",
+      "keywords": [
+        "LLVM (GlobalISel, TableGen, assembler, DWARF/ELF)",
+        "SDK design (Dreamcast, SNAP)"
+      ]
+    },
+    {
+      "name": "Security",
+      "keywords": [
+        "vulnerability research and responsible disclosure; found and privately reported a remote-code-execution bug in Crypto++"
+      ]
     }
   ],
   "volunteer": [
