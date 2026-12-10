@@ -2,11 +2,11 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "basics": {
     "name": "John Byrd",
-    "label": "Software Development Executive",
+    "label": "Engineering Executive — Audio, Applied AI & Developer Platforms",
     "email": "jbyrd@post.harvard.edu",
     "url": "https://www.johnbyrd.com",
     "location": {
-      "city": "Irvine",
+      "city": "Garden Grove",
       "countryCode": "US",
       "region": "CA"
     },
@@ -17,36 +17,42 @@
         "username": "johnwbyrd"
       },
       {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/john-byrd",
+        "username": "john-byrd"
+      },
+      {
         "network": "Quora",
         "url": "https://qr.ae/TWvVXF",
         "username": "John Byrd"
       }
     ],
-    "summary": "Software executive with an active AI portfolio: audio ML for real-time systems, LLM tooling for code understanding, and transformer internals. Decades leading engineering teams and shipping software, from the Sega Dreamcast SDK to recent audio-AI products. Currently building open-source AI tooling.",
+    "summary": "Harvard CS. Three decades of engineering leadership building the platforms other developers ship on: the Sega Dreamcast SDK, CRI's audio middleware, the llvm-mos compiler, and Varantic, a patented generative-audio engine in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor. Builds teams from zero, sets up the test bench before the first hire, and is still shipping code: 29 merged llvm-mos pull requests since July 2025, plus open-source AI developer tools and agentic systems built on Claude Code.",
     "highlights": [
-      "Recent open-source AI work: audio ML for real-time systems, LLM code-understanding tooling, annotated transformer implementations",
-      "Deep technical foundation: AI patents granted; contributions to LLVM, cryptography, and low-level systems",
-      "Decades shipping software across consoles, tools, and audio products — from the Sega Dreamcast SDK to modern audio middleware",
-      "Proven passion and talent for building and mentoring engineering teams"
+      "Leadership: hiring, coaching, building teams from zero, vendor-to-in-house transitions, Agile and Scrum, CI/CD, offshore ODM partners.",
+      "Languages: C, C++ (since cfront), C#, Python, JavaScript (Node.js), SQL, MATLAB, Lisp.",
+      "Systems & tools: embedded Linux (Yocto), Linux drivers, RTOS, Docker, Git, GitLab, Perforce (depots, Streams), hardware-in-the-loop CI, AWS.",
+      "Applied AI: Claude Code, agentic workflows, RAG, PyTorch, transformer internals, generative audio models, MCP server prototyping (FastAPI).",
+      "Audio: DSP, game audio engines, 3-D sound, middleware, audio tooling, multi-platform console development.",
+      "Compilers & platforms: LLVM (GlobalISel, TableGen, assembler, DWARF/ELF), SDK design (Dreamcast, SNAP).",
+      "Security: vulnerability research and responsible disclosure; found and privately reported a remote-code-execution bug in Crypto++."
     ]
   },
   "work": [
     {
       "name": "Gigantic Software",
-      "position": "Chief Executive Officer",
+      "position": "Founder & Principal Engineer",
       "url": "https://www.giganticsoftware.com/",
       "location": "Irvine, CA",
       "startDate": "2006-10",
       "endDate": "present",
-      "summary": "Founded company developing audio middleware and tools based on novel AI model.",
+      "summary": "Founded company developing audio middleware and tools based on a novel AI model.",
       "highlights": [
-        "Made and sold audio middleware and tools, based on novel AI model",
-        "Acquired customers including Sony, Disney, Technicolor, Konami, Electronic Arts",
-        "Wrote novel DSP code and tools for next-generation consoles",
-        "Millions of copies of games sold using company's technology",
-        "Filed patents on new designs",
-        "Gave multiple presentations at GDC",
-        "Invited speaker at USC's Interactive Media and Games Division and AES"
+        "Put generative audio AI into production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor by inventing Varantic, a generative sound-effects engine that creates a new variation of a sound on every playback (US Patent 10,453,434, sole inventor).",
+        "Helped Sony defeat an $84M patent claim as its lead expert witness in Sony v. TVI; after a three-week federal jury trial, all four asserted patents were invalidated.",
+        "Sold audio middleware, DSP code, and tools for next-generation consoles to customers including Sony, Disney, Technicolor, Konami, and Electronic Arts; games using the company's technology shipped millions of copies.",
+        "Shipped Silent Hill: Homecoming (Konami, 2008) by building its audio engine and 3-D sound renderer from scratch, as contractor to Double Helix Games.",
+        "Currently developing the next version of Varantic."
       ]
     },
     {
@@ -58,12 +64,10 @@
       "endDate": "2025-05",
       "summary": "Led internal software development for novel audio products.",
       "highlights": [
-        "Created, hired and managed internal software development team",
-        "Conceived, built, and proved new software platform for novel audio products",
-        "Established Agile development processes with highly distributed development teams",
-        "Built source code repository and CI/CD test systems",
-        "Delivered new software features on a monthly cadence",
-        "Managed and mentored software engineers of widely varying skill levels and abilities"
+        "Replaced Sonance's outside software vendor with an in-house team: hired and managed five engineers (four at its largest) and built a new software platform for novel audio products.",
+        "Shipped monthly releases, deployed in several places, on i.MX8M Mini embedded Linux (Yocto) and RTOS targets by setting up CI before the first hire, then hardware-in-the-loop testing, Docker builds, and a self-hosted GitLab instance.",
+        "Brought the team onto Claude Code in 2025 for daily sprint work and everyday development.",
+        "Kept legacy Sonance products running while migrating off them, and ran Agile, Scrum, and sprints across distributed teams and Chinese ODM partners."
       ]
     },
     {
@@ -75,11 +79,18 @@
       "endDate": "2006-10",
       "summary": "Founded US division selling CRI's audio middleware products to American market.",
       "highlights": [
-        "Founded US division",
-        "Sold CRI's audio middleware products, originally developed by SEGA-AM2, into US markets",
-        "Cultivated leads, demonstrated products, answered deep technical questions",
-        "Negotiated contracts and payment schedules with most major US game publishers",
-        "Built profitable business in under three years"
+        "Took CRI's US division from founding to profitability in two years and $1.1M in annual revenue by 2006 by signing Activision, Ubisoft, THQ, Konami, and Take-Two with a $1 first-title license that made CRI a vendor of record at each publisher."
+      ]
+    },
+    {
+      "name": "Sega.com",
+      "position": "Principal Engineer",
+      "location": "San Francisco, CA",
+      "startDate": "2003-03",
+      "endDate": "2003-09",
+      "summary": "Developed the SNAP SDK for online console gaming.",
+      "highlights": [
+        "Shipped the SNAP SDK for online multiplayer console games (lobbies, matchmaking, sessions) on Xbox, GameCube, and PlayStation 2 by owning its roadmap and optimizing it for all three."
       ]
     },
     {
@@ -91,9 +102,17 @@
       "endDate": "2003-03",
       "summary": "Managed team for AAA action-sports game.",
       "highlights": [
-        "Tasked and scheduled 61 artists, engineers and production personnel for Freekstyle, an AAA action-sports game",
-        "Triaged and assigned bugs",
-        "Managed master game schedule"
+        "Shipped Freekstyle, an AAA action-sports game, by running the master schedule and bug triage for over 60 people, including assigning work to the team's managers and directors."
+      ]
+    },
+    {
+      "name": "Game Programming Gems 3 (Charles River Media)",
+      "position": "Section Editor, Mathematics",
+      "startDate": "2001",
+      "endDate": "2002",
+      "summary": "Edited the Mathematics section of Game Programming Gems 3.",
+      "highlights": [
+        "Edited the Mathematics section of Game Programming Gems 3 (2002), a volume in the games industry's long-running programming reference series."
       ]
     },
     {
@@ -105,12 +124,8 @@
       "endDate": "2001-03",
       "summary": "Created the Sega Dreamcast SDK.",
       "highlights": [
-        "Created the Sega Dreamcast (Katana) SDK",
-        "Managed development, integration and testing for several Dreamcast core libraries and tools",
-        "Managed North American developer technical support",
-        "Built long-term relationships with developers and partner companies",
-        "Coached and helped grow engineers and non-technical employees",
-        "Full-time staff of thirteen"
+        "Supported hundreds of developers building for the Dreamcast by creating its SDK (Katana) and running North American Developer Technical Support with a staff of 13.",
+        "Led the on-site debugging that fixed a crash in every Midway Dreamcast launch title on US retail hardware: with Sega and Midway engineers, traced it to a floating MIDI-input pin on the sound chip, then rewrote the audio driver."
       ]
     }
   ],
@@ -126,62 +141,75 @@
   "awards": [],
   "projects": [
     {
-      "name": "comprehend",
-      "description": "A methodology for making AI assistants understand code bases via a measure-first workflow",
-      "url": "https://github.com/johnwbyrd/comprehend"
-    },
-    {
-      "name": "zbc",
-      "description": "Zero Board Computer: a specification for an emulatable, open-source software bringup board",
-      "url": "https://github.com/johnwbyrd/zbc"
-    },
-    {
-      "name": "aggrogpt",
-      "description": "Annotated reading of Karpathy's microgpt plus a typed PyTorch reimplementation with a thin tensor abstraction",
-      "url": "https://github.com/johnwbyrd/aggrogpt"
-    },
-    {
       "name": "llvm-mos",
-      "description": "Founded project, helped write 6502 backend for LLVM, and built development community",
+      "description": "Founded the project (2020; 500+ GitHub stars, an active contributor community, dozens of shipped games). Since July 2025, landed 29 merged pull requests bringing source-level debugging to the 6502: DWARF call-frame information, an LLDB MOS ABI plugin, stack unwinding against MAME's GDB stub, and GlobalISel debug-info salvaging, plus a hand-tuned single-precision softfloat library.",
       "url": "https://llvm-mos.org/wiki/Welcome"
     },
     {
-      "name": "Crypto++ Remote Code Execution Vulnerability",
-      "description": "Found and ethically reported remote code execution vulnerability",
-      "url": "https://github.com/weidai11/cryptopp/issues/302"
+      "name": "picomos",
+      "description": "Batteries-included cross-development SDK for 6502-family machines: the llvm-mos toolchain, my port of the picolibc C library, and per-machine startup and I/O overlays, with nightly builds for each host.",
+      "url": "https://github.com/johnwbyrd/picomos"
+    },
+    {
+      "name": "comprehend",
+      "description": "Open-source retrieval-augmented generation (RAG) method for codebases that uses agentic retrieval instead of an embedding index: parallel subagents read and summarize the code into a shared REPL memory. Starred by other developers. Built an A/B harness that measures accuracy and token cost with and without it on SWE-bench Lite, SWE-QA, and RepoQA.",
+      "url": "https://github.com/johnwbyrd/comprehend"
+    },
+    {
+      "name": "uproro",
+      "description": "Private repository; demo on request. Personal agentic workflow system and CRM, run daily on Claude Code: about 170 Node.js modules, with tested procedures behind thin per-task prompts, parallel subagents, and human-approval gates before any email, calendar, or web action."
+    },
+    {
+      "name": "delay-concealment",
+      "description": "Jitter-buffer depth recommender for real-time audio: models network packet delay statistically, refits online, and tells the receiver when to grow or shrink its buffer.",
+      "url": "https://github.com/johnwbyrd/delay-concealment"
     }
   ],
   "volunteer": [
     {
-      "organization": "University of Southern California",
-      "position": "Guest Lecturer",
-      "summary": "Lectured on interactive audio",
-      "url": "https://games.usc.edu/"
+      "organization": "The 3DO Company",
+      "position": "Curriculum author and instructor",
+      "summary": "Wrote and taught the games industry's first audio-programming curriculum (1995) to 3DO licensee developers"
     },
     {
-      "organization": "Game Developer Conference",
+      "organization": "Game Developers Conference",
       "position": "Speaker",
-      "summary": "Presented at industry leading game development conference"
+      "summary": "Four talks, 1997–2016",
+      "url": "https://gdconf.com/"
     },
     {
       "organization": "AES",
       "position": "Speaker",
-      "summary": "Presented ten-year predictions about artificial intelligence trends in audio",
+      "summary": "2019 presentation: ten-year predictions on AI trends in audio",
       "url": "http://www.aes.org/"
+    },
+    {
+      "organization": "University of Southern California",
+      "position": "Former guest lecturer",
+      "summary": "Game audio",
+      "url": "https://games.usc.edu/"
+    },
+    {
+      "organization": "Harvard College",
+      "position": "Improv teacher",
+      "summary": "Taught improv at Harvard and elsewhere"
     },
     {
       "organization": "Quora",
       "position": "Top Writer",
-      "summary": "Top Writer on software development and management with over 11M views, translated by fans into eight languages",
+      "summary": "Top Writer on software development and management: 17k+ followers, 11M+ views (~100K/week average), translated by fans into eight languages",
       "url": "https://qr.ae/TW2aMA",
-      "highlights": ["Averaging 100K views per week", "Over 11M total views", "Translated into eight languages"]
+      "highlights": [
+        "Averaging 100K views per week",
+        "Over 11M total views",
+        "Translated into eight languages"
+      ]
     }
   ],
   "languages": [],
   "interests": [],
   "references": [],
   "meta": {
-    "lastModified": "2026-08-23"
+    "lastModified": "2026-12-10"
   }
 }
-
