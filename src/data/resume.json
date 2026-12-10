@@ -64,7 +64,7 @@
       "endDate": "2025-05",
       "summary": "Led internal software development for novel audio products.",
       "highlights": [
-        "Replaced Sonance's outside software vendor with an in-house team: hired and managed five engineers (four at its largest) and built a new software platform for novel audio products.",
+        "Replaced Sonance's outside software vendor with an in-house team: hired and managed five engineers (four at its largest), ran all their performance reviews and promotion and raise recommendations, and built a new software platform for novel audio products.",
         "Shipped monthly releases, deployed in several places, on i.MX8M Mini embedded Linux (Yocto) and RTOS targets by setting up CI before the first hire, then hardware-in-the-loop testing, Docker builds, and a self-hosted GitLab instance.",
         "Brought the team onto Claude Code in 2025 for daily sprint work and everyday development.",
         "Kept legacy Sonance products running while migrating off them, and ran Agile, Scrum, and sprints across distributed teams and Chinese ODM partners."
@@ -124,7 +124,7 @@
       "endDate": "2001-03",
       "summary": "Created the Sega Dreamcast SDK.",
       "highlights": [
-        "Supported hundreds of developers building for the Dreamcast by creating its SDK (Katana) and running North American Developer Technical Support with a staff of 13.",
+        "Supported hundreds of developers building for the Dreamcast by creating its SDK (Katana) and running North American Developer Technical Support with a staff of 13; the console's North American library reached about 250 titles.",
         "Led the on-site debugging that fixed a crash in every Midway Dreamcast launch title on US retail hardware: with Sega and Midway engineers, traced it to a floating MIDI-input pin on the sound chip, then rewrote the audio driver."
       ]
     }
@@ -147,7 +147,7 @@
     },
     {
       "name": "picomos",
-      "description": "Batteries-included cross-development SDK for 6502-family machines: the llvm-mos toolchain, my port of the picolibc C library, and per-machine startup and I/O overlays, with nightly builds for each host.",
+      "description": "Batteries-included cross-development SDK for 6502-family machines: the llvm-mos toolchain, a port of the picolibc C library, and per-machine startup and I/O overlays, with nightly builds for each host.",
       "url": "https://github.com/johnwbyrd/picomos"
     },
     {
@@ -169,7 +169,7 @@
     {
       "organization": "The 3DO Company",
       "position": "Curriculum author and instructor",
-      "summary": "Wrote and taught the games industry's first audio-programming curriculum (1995) to 3DO licensee developers"
+      "summary": "Wrote and taught the games industry's first audio-programming curriculum (1995) to hundreds of 3DO licensee developers"
     },
     {
       "organization": "Game Developers Conference",
