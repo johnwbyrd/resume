@@ -27,11 +27,11 @@
         "username": "John Byrd"
       }
     ],
-    "summary": "Harvard CS. Three decades of engineering leadership building the platforms other developers ship on: the Sega Dreamcast SDK, CRI's audio middleware, the llvm-mos compiler, and Varantic. Builds teams from zero, sets up the test bench before the first hire, and still ships code.",
+    "summary": "Engineering leader who builds the platforms other developers ship on. Created the Sega Dreamcast SDK; invented Varantic (US Patent 10,453,434), a generative-audio engine in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor; founded the llvm-mos compiler. Builds teams from zero, sets up the test bench before the first hire, and still ships code.",
     "highlights": [
-      "Invented Varantic, a generative-audio engine (US Patent 10,453,434) in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor.",
       "Helped Sony defeat an $84M patent claim as its lead expert witness; the jury invalidated all four asserted patents.",
       "Took CRI Middleware's US division from founding to profitability in two years and $1.1M in annual revenue.",
+      "Replaced Sonance's outside software vendor with an in-house team of five engineers, hired and managed from zero.",
       "29 merged llvm-mos pull requests since July 2025, bringing source-level debugging to the 6502."
     ]
   },
