@@ -27,12 +27,12 @@
         "username": "John Byrd"
       }
     ],
-    "summary": "Harvard CS. Three decades of engineering leadership building the platforms other developers ship on: the Sega Dreamcast SDK, CRI's audio middleware, the llvm-mos compiler, and Varantic, a patented generative-audio engine in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor. Builds teams from zero, sets up the test bench before the first hire, and is still shipping code: 29 merged llvm-mos pull requests since July 2025, plus open-source AI developer tools and agentic systems built on Claude Code.",
+    "summary": "Harvard CS. Three decades of engineering leadership building the platforms other developers ship on: the Sega Dreamcast SDK, CRI's audio middleware, the llvm-mos compiler, and Varantic. Builds teams from zero, sets up the test bench before the first hire, and still ships code.",
     "highlights": [
-      "Invented Varantic, a generative-audio engine (US Patent 10,453,434) in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor",
-      "Helped Sony defeat an $84M patent claim as its lead expert witness; the jury invalidated all four asserted patents",
-      "Took CRI Middleware's US division from founding to profitability in two years and $1.1M in annual revenue",
-      "29 merged llvm-mos pull requests since July 2025, bringing source-level debugging to the 6502"
+      "Invented Varantic, a generative-audio engine (US Patent 10,453,434) in production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor.",
+      "Helped Sony defeat an $84M patent claim as its lead expert witness; the jury invalidated all four asserted patents.",
+      "Took CRI Middleware's US division from founding to profitability in two years and $1.1M in annual revenue.",
+      "29 merged llvm-mos pull requests since July 2025, bringing source-level debugging to the 6502."
     ]
   },
   "work": [
@@ -45,10 +45,11 @@
       "endDate": "present",
       "summary": "Founded company developing audio middleware and tools based on a novel AI model.",
       "highlights": [
-        "Put generative audio AI into production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor by inventing Varantic, a generative sound-effects engine that creates a new variation of a sound on every playback (US Patent 10,453,434, sole inventor).",
-        "Helped Sony defeat an $84M patent claim as its lead expert witness in Sony v. TVI; after a three-week federal jury trial, all four asserted patents were invalidated.",
-        "Sold audio middleware, DSP code, and tools for next-generation consoles to customers including Sony, Disney, Technicolor, Konami, and Electronic Arts; games using the company's technology shipped millions of copies.",
-        "Shipped Silent Hill: Homecoming (Konami, 2008) by building its audio engine and 3-D sound renderer from scratch, as contractor to Double Helix Games."
+        "Put generative audio AI into production at Sony Interactive Entertainment, Disney's Millennium Falcon: Smuggler's Run, and Technicolor by inventing Varantic, a generative sound-effects engine (US Patent 10,453,434, sole inventor).",
+        "Helped Sony defeat an $84M patent claim as lead expert witness in Sony v. TVI; the jury invalidated all four asserted patents.",
+        "Sold audio middleware, DSP code, and console tools to customers including Sony, Disney, Technicolor, Konami, and Electronic Arts; games using them shipped millions of copies.",
+        "Shipped Silent Hill: Homecoming (Konami, 2008) by building its audio engine and 3-D sound renderer from scratch, as contractor to Double Helix Games.",
+        "Ran the company's online licensing and trial service for its products."
       ]
     },
     {
@@ -60,10 +61,10 @@
       "endDate": "2025-05",
       "summary": "Led internal software development for novel audio products.",
       "highlights": [
-        "Replaced Sonance's outside software vendor with an in-house team: hired and managed five engineers (four at its largest), ran all their performance reviews and promotion and raise recommendations, and built a new software platform for novel audio products.",
-        "Shipped monthly releases, deployed in several places, on i.MX8M Mini embedded Linux (Yocto) and RTOS targets by setting up CI before the first hire, then hardware-in-the-loop testing, Docker builds, and a self-hosted GitLab instance.",
+        "Replaced Sonance's outside software vendor with an in-house team of five engineers (four at its largest): hired them, ran their performance reviews, and recommended promotions and raises.",
+        "Built a new audio software platform and shipped monthly releases on i.MX8M Mini embedded Linux (Yocto) and RTOS, with CI set up before the first hire, hardware-in-the-loop testing, and Docker builds.",
         "Brought the team onto Claude Code in 2025 for daily sprint work and everyday development.",
-        "Kept legacy Sonance products running while migrating off them, and ran Agile, Scrum, and sprints across distributed teams and Chinese ODM partners."
+        "Kept legacy products running while migrating off them; ran Agile and Scrum across distributed teams and Chinese ODM partners."
       ]
     },
     {
@@ -75,7 +76,7 @@
       "endDate": "2006-10",
       "summary": "Founded US division selling CRI's audio middleware products to American market.",
       "highlights": [
-        "Took CRI's US division from founding to profitability in two years and $1.1M in annual revenue by 2006 by signing Activision, Ubisoft, THQ, Konami, and Take-Two with a $1 first-title license that made CRI a vendor of record at each publisher."
+        "Took CRI's US division from founding to profitability in two years and $1.1M in annual revenue by 2006, signing Activision, Ubisoft, THQ, Konami, and Take-Two."
       ]
     },
     {
@@ -86,7 +87,7 @@
       "endDate": "2003-09",
       "summary": "Developed the SNAP SDK for online console gaming.",
       "highlights": [
-        "Shipped the SNAP SDK for online multiplayer console games (lobbies, matchmaking, sessions) on Xbox, GameCube, and PlayStation 2 by owning its roadmap and optimizing it for all three."
+        "Shipped the SNAP online-multiplayer SDK (lobbies, matchmaking, sessions) on Xbox, GameCube, and PlayStation 2, and owned its roadmap."
       ]
     },
     {
@@ -98,7 +99,7 @@
       "endDate": "2003-03",
       "summary": "Managed team for AAA action-sports game.",
       "highlights": [
-        "Shipped Freekstyle, an AAA action-sports game, by running the master schedule and bug triage for over 60 people, including assigning work to the team's managers and directors."
+        "Shipped Freekstyle, an AAA action-sports game, by running the master schedule and bug triage for over 60 people, including the team's managers and directors."
       ]
     },
     {
@@ -120,8 +121,8 @@
       "endDate": "2001-03",
       "summary": "Created the Sega Dreamcast SDK.",
       "highlights": [
-        "Supported hundreds of developers building for the Dreamcast by creating its SDK (Katana) and running North American Developer Technical Support with a staff of 13; the console's North American library reached about 250 titles.",
-        "Led the on-site debugging that fixed a crash in every Midway Dreamcast launch title on US retail hardware: with Sega and Midway engineers, traced it to a floating MIDI-input pin on the sound chip, then rewrote the audio driver."
+        "Supported hundreds of developers by creating the Dreamcast SDK (Katana) and running North American Developer Technical Support (staff of 13); the North American library reached about 250 titles.",
+        "Led the on-site debugging that fixed a crash in every Midway Dreamcast launch title on US retail hardware, traced to a floating pin on the sound chip; rewrote the audio driver."
       ]
     }
   ],
@@ -138,22 +139,22 @@
   "projects": [
     {
       "name": "llvm-mos",
-      "description": "Founded the project (2020; 500+ GitHub stars, an active contributor community, dozens of shipped games). Since July 2025, landed 29 merged pull requests bringing source-level debugging to the 6502: DWARF call-frame information, an LLDB MOS ABI plugin, stack unwinding against MAME's GDB stub, and GlobalISel debug-info salvaging, plus a hand-tuned single-precision softfloat library.",
+      "description": "Founded it in 2020 (500+ GitHub stars, dozens of shipped games); since July 2025, 29 merged pull requests adding source-level debugging for the 6502: DWARF call-frame information, an LLDB plugin, and stack unwinding.",
       "url": "https://llvm-mos.org/wiki/Welcome"
     },
     {
       "name": "picomos",
-      "description": "Batteries-included cross-development SDK for 6502-family machines: the llvm-mos toolchain, a port of the picolibc C library, and per-machine startup and I/O overlays, with nightly builds for each host.",
+      "description": "Cross-development SDK for 6502-family machines: the llvm-mos toolchain, a picolibc C library port, and per-machine overlays, with nightly builds.",
       "url": "https://github.com/johnwbyrd/picomos"
     },
     {
       "name": "comprehend",
-      "description": "Open-source retrieval-augmented generation (RAG) method for codebases that uses agentic retrieval instead of an embedding index: parallel subagents read and summarize the code into a shared REPL memory. Starred by other developers. Built an A/B harness that measures accuracy and token cost with and without it on SWE-bench Lite, SWE-QA, and RepoQA.",
+      "description": "Open-source retrieval-augmented generation (RAG) for codebases, using agentic retrieval instead of an embedding index, with an A/B benchmark harness (SWE-bench Lite, SWE-QA, RepoQA). Starred by other developers.",
       "url": "https://github.com/johnwbyrd/comprehend"
     },
     {
       "name": "uproro",
-      "description": "Private repository; demo on request. Personal agentic workflow system and CRM, run daily on Claude Code: about 170 Node.js modules, with tested procedures behind thin per-task prompts, parallel subagents, and human-approval gates before any email, calendar, or web action."
+      "description": "Private repository; demo on request. Personal agentic workflow system and CRM, run daily on Claude Code: about 170 Node.js modules, parallel subagents, and human-approval gates before any outside action."
     },
     {
       "name": "delay-concealment",
