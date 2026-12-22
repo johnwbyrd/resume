@@ -122,7 +122,7 @@
       "summary": "Created the Sega Dreamcast SDK.",
       "highlights": [
         "Supported hundreds of developers by creating the Dreamcast SDK (Katana) and running North American Developer Technical Support (staff of 13); the North American library reached about 250 titles.",
-        "Led the on-site debugging that fixed a crash in every Midway Dreamcast launch title on US retail hardware, traced to a floating pin on the sound chip; rewrote the audio driver."
+        "Led the on-site debugging that fixed a crash in every Midway Dreamcast launch title on US retail hardware, traced to a floating pin on the sound chip."
       ]
     }
   ],
